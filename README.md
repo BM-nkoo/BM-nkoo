@@ -9,6 +9,4 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/wjDQVY0k/e57c599d231c36019173fae2145d21e4.jpg' border='0' alt='e57c599d231c36019173fae2145d21e4'></a>
 
-<img width="280" height="246" alt="1000006941" src="https://github.com/user-attachments/assets/df54796e-b8da-47c5-a84c-d3e37eaed900" />
-    
   </div>
